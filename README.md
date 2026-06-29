@@ -85,3 +85,61 @@ The Power BI report consists of six interactive dashboard pages, each focusing o
 * Order status distribution.
 * Delivery time monitoring.
 * Fulfillment performance and operational exception tracking.
+
+## Key Business Insights
+
+The dashboard enables several business and operational insights, including:
+
+* Total business revenue exceeded **₹12 million** across **10,000 customer orders**.
+* The average order value was approximately **₹1,242**, indicating consistent customer spending.
+* Revenue generation varied across cities, helping identify high-performing regional markets.
+* Cooking Essentials emerged as the highest revenue-generating product category.
+* Inventory analysis identified more than **2,000 products** requiring replenishment based on stock and reorder levels.
+* More than **88%** of inventory remained in a healthy stock condition.
+* Dark store performance analysis highlighted differences in revenue, order volume, rider availability, and active order workload across locations.
+* The overall order fulfillment rate exceeded **90%**, demonstrating strong operational performance.
+* Delivery performance remained consistent with an average delivery time of approximately **15 minutes**.
+
+## Dashboard Screenshots
+
+### Executive Dashboard
+
+![Executive Dashboard](Images/01_Executive_Dashboard.png)
+
+---
+
+### Customer Analytics
+
+![Customer Analytics](Images/02_Customer_Analytics.png)
+
+---
+
+### Product Analytics
+
+![Product Analytics](Images/03_Product_Analytics.png)
+
+---
+
+### Inventory Analytics
+
+![Inventory Analytics](Images/04_Inventory_Analytics.png)
+
+---
+
+### Dark Store Analytics
+
+![Dark Store Analytics](Images/05_Dark_Store_Analytics.png)
+
+---
+
+### Delivery & Fulfillment Analytics
+
+![Fulfillment Analytics](Images/06_Fulfillment_Analytics.png)
+
+Author
+
+K Nivedita
+
+Business Intelligence | Data Analytics | Supply Chain Analytics
+
+This project was developed as an end-to-end Business Intelligence portfolio project demonstrating Python, MySQL, SQL, Power BI, and DAX skills.
