@@ -1,0 +1,31 @@
+dark_store_id,city,area,pincode,storage_capacity,active_orders,available_riders
+DS001,Mumbai,Andheri,400053,2000,23,4
+DS002,Mumbai,Andheri,400053,3500,50,8
+DS003,Mumbai,Bandra,400050,5000,115,19
+DS004,Mumbai,Bandra,400050,3500,60,10
+DS005,Mumbai,Powai,400076,2000,56,9
+DS006,Mumbai,Powai,400076,5000,115,19
+DS007,Bangalore,Whitefield,560066,5000,197,33
+DS008,Bangalore,Whitefield,560066,3500,112,19
+DS009,Bangalore,Indiranagar,560038,2000,45,8
+DS010,Bangalore,Indiranagar,560038,5000,134,22
+DS011,Bangalore,Koramangla,560034,3500,59,10
+DS012,Bangalore,Koramangla,560034,3500,101,17
+DS013,Delhi,Saket,110017,3500,87,14
+DS014,Delhi,Saket,110017,2000,32,5
+DS015,Delhi,Rohini,110085,5000,176,29
+DS016,Delhi,Rohini,110085,2000,59,10
+DS017,Delhi,Dwarka,110075,3500,59,10
+DS018,Delhi,Dwarka,110075,5000,156,26
+DS019,Hyderabad,Gachibowli,500032,5000,144,24
+DS020,Hyderabad,Gachibowli,500032,3500,93,16
+DS021,Hyderabad,Jubilee Hills,500033,2000,22,4
+DS022,Hyderabad,Jubilee Hills,500033,3500,93,16
+DS023,Hyderabad,Madhapur,500081,2000,48,8
+DS024,Hyderabad,Madhapur,500081,3500,72,12
+DS025,Kolkata,Salt Lake,700091,5000,197,33
+DS026,Kolkata,Salt Lake,700091,3500,82,14
+DS027,Kolkata,New Town,700156,2000,24,4
+DS028,Kolkata,New Town,700156,3500,97,16
+DS029,Kolkata,Park Street,700016,5000,169,28
+DS030,Kolkata,Park Street,700016,2000,30,5
